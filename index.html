@@ -1,0 +1,52 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Siask — Access Restricted</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- LOCK SCREEN -->
+  <section id="lockscreen" class="active">
+    <div class="scanner-container">
+      <svg class="fingerprint" viewBox="0 0 200 200">
+        <path d="M100 20c-40 0-70 30-70 70v40c0 30 20 50 20 50"
+              fill="none" stroke="#00bfff" stroke-width="3"/>
+        <path d="M100 40c-30 0-50 20-50 50v40"
+              fill="none" stroke="#00bfff" stroke-width="2"/>
+        <path d="M100 60c-20 0-30 15-30 35v35"
+              fill="none" stroke="#00bfff" stroke-width="2"/>
+      </svg>
+
+      <div class="progress-ring">
+        <svg width="220" height="220">
+          <circle cx="110" cy="110" r="100"/>
+        </svg>
+      </div>
+
+      <p id="scan-text">Toque e segure</p>
+    </div>
+  </section>
+
+  <!-- DASHBOARD -->
+  <section id="dashboard">
+    <aside class="terminal" id="terminal"></aside>
+
+    <main class="controls">
+      <button data-type="ultra">ULTRA</button>
+      <button data-type="consp">CONSPIRAÇÃO</button>
+      <button data-type="alerta">AVISO</button>
+      <button data-type="cripto">CRÍPTICAS</button>
+    </main>
+  </section>
+
+  <audio id="success-sound">
+    <source src="data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAESsAACJWAAACABAAZGF0YQAAAAA=" type="audio/wav">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
